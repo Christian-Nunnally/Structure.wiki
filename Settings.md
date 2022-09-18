@@ -1,10 +1,8 @@
-# Settings File
-
 A few special settings are configured in a `settings.structure` file, the first time structure runs this file will be generated. 
 
 If you followed the basic installation instructions, the location of the settings file will be `Structure\Structure\bin\Debug\net6.0\settings.structure`.
 
-## Options
+# Options
 ### - **`SavePath`**
 This is the only important setting. This points to the directory you want your progress to be loaded/saved from. 
 
@@ -38,7 +36,7 @@ Whether or not to enable debugging mode. Everything will work normally but new i
 
 > Can be `true` or `false`. 
 
-## Format
+# Format
 ```json
 {
   "SavePath": "Structure\\Structure\\bin\\Debug\\net6.0\\Save\\",
