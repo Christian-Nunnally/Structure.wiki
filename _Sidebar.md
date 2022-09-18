@@ -8,3 +8,5 @@
 #### [Multitasker]()
 #### [Visualizer]()
 #### [Module Manager]()
+# [Additional Concepts](https://github.com/Christian-Nunnally/Structure/wiki/Additional-Concepts)
+#### [Hotkeys](https://github.com/Christian-Nunnally/Structure/wiki/Hotkeys)
