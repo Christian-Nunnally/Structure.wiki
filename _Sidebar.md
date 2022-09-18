@@ -3,7 +3,7 @@
 #### 1. [Getting Started](https://github.com/Christian-Nunnally/Structure/wiki/Getting-Started)
 #### 2. [Additional Concepts](https://github.com/Christian-Nunnally/Structure/wiki/Additional-Concepts)
 # [Modules](https://github.com/Christian-Nunnally/Structure/wiki/Modules)
-#### [Task List]()
+#### [Task List](https://github.com/Christian-Nunnally/Structure/wiki/Task-List)
 #### [Routines]()
 #### [Multitasker]()
 #### [Visualizer]()
