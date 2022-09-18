@@ -7,3 +7,5 @@
 
 3. Run Structure
 > `.\Structure\bin\Debug\net6.0\Structure.exe`
+
+Next: [1. Getting Started](https://github.com/Christian-Nunnally/Structure/wiki/Getting-Started)
