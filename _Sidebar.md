@@ -2,7 +2,7 @@
 #### 0. [Installation](https://github.com/Christian-Nunnally/Structure/wiki/Installation)
 #### 1. [Getting Started](https://github.com/Christian-Nunnally/Structure/wiki/Getting-Started)
 #### 2. [Additional Concepts](https://github.com/Christian-Nunnally/Structure/wiki/Additional-Concepts)
-# [Modules]()
+# [Modules](https://github.com/Christian-Nunnally/Structure/wiki/Modules)
 #### [Task List]()
 #### [Routines]()
 #### [Multitasker]()
