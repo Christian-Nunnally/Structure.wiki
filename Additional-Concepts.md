@@ -1,1 +1,1 @@
-Hi
+- [Hotkeys](https://github.com/Christian-Nunnally/Structure/wiki/Hotkeys)
